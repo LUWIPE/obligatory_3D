@@ -1,0 +1,85 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <tab name="Init" type="InitTab" active="false" scrollx="19.999999999999773" scrolly="0" scale="0.9"></tab>
+  <tab name="New Tab" type="CommonTab" active="true" scrollx="-125.76655578613281" scrolly="42.987850189208984" scale="1">
+    <block xmlns="https://developers.google.com/blockly/xml" type="whenClicked" id="FSP9Y~Ri@l25iyZcGlwU" inline="false" x="290" y="30">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+      <field name="X_RAY">FALSE</field>
+      <field name="DOUBLE_CLICK">FALSE</field>
+      <field name="LEFT_BUTTON">TRUE</field>
+      <field name="MIDDLE_BUTTON">TRUE</field>
+      <field name="RIGHT_BUTTON">TRUE</field>
+      <value name="VALUE">
+        <shadow type="objectList" id="AsYNxhkGX[|95{f:j`fm">
+          <field name="FIELDNAME">&lt;none&gt;</field>
+        </shadow>
+        <block type="text" id="=RKe`myDs/S{hDh1inGQ">
+          <field name="TEXT">metallicBtn</field>
+        </block>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="r28@=[R)PHc@=x#=Lhu`">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="_./5b-dNO0PV/=Wm7S`|">
+              <field name="FIELDNAME">Metallic</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="Y!/k6z2C)HhE2]srUZB(">
+              <field name="FIELDNAME">Laptop_Hinge</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="whenClicked" id="2j3Vcz,|[AfXH:LX8:No" inline="false" x="290" y="130">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+      <field name="X_RAY">FALSE</field>
+      <field name="DOUBLE_CLICK">FALSE</field>
+      <field name="LEFT_BUTTON">TRUE</field>
+      <field name="MIDDLE_BUTTON">TRUE</field>
+      <field name="RIGHT_BUTTON">TRUE</field>
+      <value name="VALUE">
+        <shadow type="objectList" id="AsYNxhkGX[|95{f:j`fm">
+          <field name="FIELDNAME">&lt;none&gt;</field>
+        </shadow>
+        <block type="text" id="O}MQy{uA98lAiBt^.v:t">
+          <field name="TEXT">limeBtn</field>
+        </block>
+      </value>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="whenClicked" id="yj*OOg7yP!87i*8rpAZ-" inline="false" x="290" y="290">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+      <field name="X_RAY">FALSE</field>
+      <field name="DOUBLE_CLICK">FALSE</field>
+      <field name="LEFT_BUTTON">TRUE</field>
+      <field name="MIDDLE_BUTTON">TRUE</field>
+      <field name="RIGHT_BUTTON">TRUE</field>
+      <value name="VALUE">
+        <shadow type="objectList" id="AsYNxhkGX[|95{f:j`fm">
+          <field name="FIELDNAME">&lt;none&gt;</field>
+        </shadow>
+        <block type="text" id="j{Kv]@%wUEZ(n63tKini">
+          <field name="TEXT">roseBtn</field>
+        </block>
+      </value>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="whenClicked" id="t;,cWw!of8.~ip~[~r2[" inline="false" x="290" y="390">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+      <field name="X_RAY">FALSE</field>
+      <field name="DOUBLE_CLICK">FALSE</field>
+      <field name="LEFT_BUTTON">TRUE</field>
+      <field name="MIDDLE_BUTTON">TRUE</field>
+      <field name="RIGHT_BUTTON">TRUE</field>
+      <value name="VALUE">
+        <shadow type="objectList" id="AsYNxhkGX[|95{f:j`fm">
+          <field name="FIELDNAME">&lt;none&gt;</field>
+        </shadow>
+        <block type="text" id="[7ubI./=/T+!YFEEzwZ.">
+          <field name="TEXT">blackBtn</field>
+        </block>
+      </value>
+    </block>
+  </tab>
+  <editorsettings viewport-x="1029" viewport-y="37" viewport-w="698" viewport-h="422" viewport-hidden="true" toolbox-library-mode="false" toolbox-minimized-mode="false"></editorsettings>
+</xml>

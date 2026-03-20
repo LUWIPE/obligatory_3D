@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- __V3D_PUZZLES__ - enable Puzzles button in the App Manager -->
+<!-- __V3D_TEMPLATE__ - template-based file; delete this line to prevent this file from being updated -->
+<html lang="en">
+<head>
+  <title>Verge3D Web Interactive</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+
+  <!-- Search Engines -->
+  <meta name="description" content="Interactive 3D Web application made with Verge3D. Immerse yourself in amazing graphics experience offered by state-of-the art WebGL and HTML5 technologies.">
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Verge3D Web Interactive">
+  <meta name="twitter:description" content="Interactive 3D Web application made with Verge3D. Immerse yourself in amazing graphics experience offered by state-of-the art WebGL and HTML5 technologies.">
+  <meta name="twitter:image:src" content="https://cdn.soft8soft.com/images/player_socials.jpg">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Verge3D Web Interactive">
+  <meta property="og:description" content="Interactive 3D Web application made with Verge3D. Immerse yourself in amazing graphics experience offered by state-of-the art WebGL and HTML5 technologies.">
+  <meta property="og:image" content="https://cdn.soft8soft.com/images/player_socials.jpg">
+  <meta property="og:type" content="website">
+
+  <meta name="generator" content="Verge3D 4.11.0">
+
+  <!-- favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="media/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="media/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="media/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="media/favicon-16x16.png">
+  <link rel="manifest" href="media/manifest.json">
+  <link rel="mask-icon" href="media/safari-pinned-tab.svg" color="#0048a5">
+  <meta name="theme-color" content="#ffffff">
+
+  <script src="v3d.js"></script>
+  <script src="obligatory_3D.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link rel="stylesheet" type="text/css" href="obligatory_3D.css">
+</head>
+
+<body>
+  <noscript>Your browser does not support JavaScript, that's why this Verge3D app could not be loaded. Try another browser or contact the <a href="https://www.soft8soft.com">developers</a> for help.</noscript>
+
+  <div id="v3d-container">
+    <div id="fullscreen-button" class="fullscreen-button fullscreen-open" title="Toggle fullscreen mode"></div>
+    <div class="container-fluid py-10 bg-white bg-opacity-75 shadow-lg rounded-b-lg">
+      <p class="text-6xl text-black text-center">Design your laptop</p>
+    </div>
+    <div class="container-fluid p-4 fixed bottom-0 left-0 right-0 bg-white bg-opacity-75 shadow-lg py-12 rounded-t-lg">
+      <div class="grid grid-cols-3 gap-4 max-w-xl mx-auto mb-4">
+        <button id="baseBtn" class="border rounded h-10 active"><h1>Laptop Base</h1></button>
+        <button id="lidBtn" class="border rounded h-10"><h1>Laptop Lid</h1></button>
+        <button id="hingeBtn" class="border rounded h-10"><h1>Laptop Hinge</h1></button>
+      </div>
+      <div id="Laptop_Base">
+        <div class="grid grid-cols-2 gap-4 max-w-xl mx-auto">
+          <button id="baseMetallicBtn" class="metallic rounded h-16"><h1>Metallic</h1></button>
+          <button id="baseLimeBtn" class="lime rounded h-16"><h1>Lime</h1></button>
+          <button id="baseRoseBtn" class="rose rounded h-16"><h1>Rose</h1></button>
+          <button id="baseBlackBtn" class="black rounded h-16"><h1>Black</h1></button>
+        </div>
+      </div>
+      <div id="Laptop_Lid" class="hidden">
+        <div class="grid grid-cols-2 gap-4 max-w-xl mx-auto">
+          <button id="lidMetallicBtn" class="metallic rounded h-16"><h1>Metallic</h1></button>
+          <button id="lidLimeBtn" class="lime rounded h-16"><h1>Lime</h1></button>
+          <button id="lidRoseBtn" class="rose rounded h-16"><h1>Rose</h1></button>
+          <button id="lidBlackBtn" class="black rounded h-16"><h1>Black</h1></button>
+        </div>
+      </div>
+      <div id="Laptop_Hinge" class="hidden">
+        <div class="grid grid-cols-2 gap-4 max-w-xl mx-auto">
+          <button id="hingeMetallicBtn" class="metallic rounded h-16"><h1>Metallic</h1></button>
+          <button id="hingeLimeBtn" class="lime rounded h-16"><h1>Lime</h1></button>
+          <button id="hingeRoseBtn" class="rose rounded h-16"><h1>Rose</h1></button>
+          <button id="hingeBlackBtn" class="black rounded h-16"><h1>Black</h1></button>
+        </div>
+      </div>
+    </div>
+  </div>
+<script>
+
+  const baseBtn = document.getElementById('baseBtn');
+  const lidBtn = document.getElementById('lidBtn');
+  const hingeBtn = document.getElementById('hingeBtn');
+  const laptopBase = document.getElementById('Laptop_Base');
+  const laptopLid = document.getElementById('Laptop_Lid');
+  const laptopHinge = document.getElementById('Laptop_Hinge');
+
+  baseBtn.addEventListener('click', () => {
+    laptopBase.classList.remove('hidden');
+    laptopLid.classList.add('hidden');
+    laptopHinge.classList.add('hidden');
+    baseBtn.classList.add('active');
+    lidBtn.classList.remove('active');
+    hingeBtn.classList.remove('active');
+  });
+
+  lidBtn.addEventListener('click', () => {
+    laptopBase.classList.add('hidden');
+    laptopLid.classList.remove('hidden');
+    laptopHinge.classList.add('hidden');
+    baseBtn.classList.remove('active');
+    lidBtn.classList.add('active');
+    hingeBtn.classList.remove('active');
+  });
+
+  hingeBtn.addEventListener('click', () => {
+    laptopBase.classList.add('hidden');
+    laptopLid.classList.add('hidden');
+    laptopHinge.classList.remove('hidden');
+    baseBtn.classList.remove('active');
+    lidBtn.classList.remove('active');
+    hingeBtn.classList.add('active');
+  });
+
+</script>
+</body>
+</html>

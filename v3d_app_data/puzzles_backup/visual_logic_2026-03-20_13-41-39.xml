@@ -1,0 +1,294 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <tab name="Init" type="InitTab" active="false" scrollx="19.999999999999545" scrolly="0" scale="0.9"></tab>
+  <tab name="New Tab" type="CommonTab" active="true" scrollx="-607.5404964821803" scrolly="218.35566695666492" scale="0.8521312152717964">
+    <block xmlns="https://developers.google.com/blockly/xml" type="eventHTMLElem" id="]]G:ln@rd@jCNT,!?#CP" x="290" y="-50">
+      <field name="EVENT">click</field>
+      <field name="PARENT">FALSE</field>
+      <value name="ID">
+        <shadow type="text" id="Uj{Wf44R$SZsxuWFC2n?">
+          <field name="TEXT">baseMetallicBtn</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="r28@=[R)PHc@=x#=Lhu`">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="_./5b-dNO0PV/=Wm7S`|">
+              <field name="FIELDNAME">Metallic</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="Y!/k6z2C)HhE2]srUZB(">
+              <field name="FIELDNAME">Laptop_Base</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="eventHTMLElem" id="xEGm8}2N-7R=p${]~E_K" x="890" y="-50">
+      <field name="EVENT">click</field>
+      <field name="PARENT">FALSE</field>
+      <value name="ID">
+        <shadow type="text" id="^4t)MI)jfA?=@H-5f*Lp">
+          <field name="TEXT">lidMetallicBtn</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="Oi)8Ngt1Bd7iE/`3-vcd">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="_ZPk^#fY{__c;l1LQ)E=">
+              <field name="FIELDNAME">Metallic</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="fLC]@B6v5`]A+p+N~p=t">
+              <field name="FIELDNAME">Laptop_Lid</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="eventHTMLElem" id="qo~wRTMm*ri5zQBm}72H" x="1490" y="-50">
+      <field name="EVENT">click</field>
+      <field name="PARENT">FALSE</field>
+      <value name="ID">
+        <shadow type="text" id="*LH5-vz]Pa%b!?;K%0+F">
+          <field name="TEXT">hingeMetallicBtn</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="y;_8b?=2Z*JgEp0S5-o5">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="(3v7h4v@;QysDUf}:Y(=">
+              <field name="FIELDNAME">Metallic</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="kqf3Be$30jj[.[`.rcQ_">
+              <field name="FIELDNAME">Laptop_Hinge</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="eventHTMLElem" id="(,8K9GAsaRG4y1V%54N:" x="290" y="70">
+      <field name="EVENT">click</field>
+      <field name="PARENT">FALSE</field>
+      <value name="ID">
+        <shadow type="text" id=",jXD_pkP#cK!jJV`4Th|">
+          <field name="TEXT">baseLimeBtn</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="1lL#:fD^SLWq5^YRp!HD">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="RzE^=Y;c1m*4k?7115:d">
+              <field name="FIELDNAME">Lime</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="./?~t`14-k[r=xRSF_.%">
+              <field name="FIELDNAME">Laptop_Base</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="eventHTMLElem" id="Sh9PX];~;%Q!.LII6[]z" x="890" y="70">
+      <field name="EVENT">click</field>
+      <field name="PARENT">FALSE</field>
+      <value name="ID">
+        <shadow type="text" id="nH=I(R@:Je6fbr=-k-17">
+          <field name="TEXT">lidLimeBtn</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="sE^}7+`kBoJ]cUsU%]i}">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="|o(u%7{Dqm6Wykdk3t^5">
+              <field name="FIELDNAME">Lime</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id=",MSbIiHei6~vuo.#!NM[">
+              <field name="FIELDNAME">Laptop_Lid</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="eventHTMLElem" id="|NukzZZ@q_q0-9}mZsmr" x="1490" y="70">
+      <field name="EVENT">click</field>
+      <field name="PARENT">FALSE</field>
+      <value name="ID">
+        <shadow type="text" id="{0|/$bZ?JywGz[0bQCm=">
+          <field name="TEXT">hingeLimeBtn</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="{Hz=0vgUh|cA}U3z.qYE">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="JMGyQOvoh;y}qUVppJP[">
+              <field name="FIELDNAME">Lime</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="}S%BC$.J8=#TZv)Fd6.7">
+              <field name="FIELDNAME">Laptop_Hinge</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="eventHTMLElem" id="E?g1+%B8*h%Pr.NxTh]_" x="290" y="190">
+      <field name="EVENT">click</field>
+      <field name="PARENT">FALSE</field>
+      <value name="ID">
+        <shadow type="text" id="v;@z1d]nNb{|Er!bcf~5">
+          <field name="TEXT">baseRoseBtn</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="M4T$-FD%m)Q|BM,{/lE^">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="?Q~`aj[M^}C?dM2P*tBi">
+              <field name="FIELDNAME">Rose</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="0FGJy,UzjIp)=~7}de.v">
+              <field name="FIELDNAME">Laptop_Base</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="eventHTMLElem" id="w|)h-ThueYab9R?x=:mP" x="890" y="190">
+      <field name="EVENT">click</field>
+      <field name="PARENT">FALSE</field>
+      <value name="ID">
+        <shadow type="text" id="Q-xyI{Se[M/zQ1!^3q`;">
+          <field name="TEXT">lidRoseBtn</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="dj%-2:h1D0*rHJqh;zn5">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="=S|n`-;-IGw(LyA=o0K%">
+              <field name="FIELDNAME">Rose</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="cwRiTVyh9193Jh!SZ#Iq">
+              <field name="FIELDNAME">Laptop_Lid</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="eventHTMLElem" id="]Mt.~`s[pW]hNO|O5|r2" x="1490" y="190">
+      <field name="EVENT">click</field>
+      <field name="PARENT">FALSE</field>
+      <value name="ID">
+        <shadow type="text" id="gWsA0ze2[OlMf=Hh5zMB">
+          <field name="TEXT">hingeRoseBtn</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="Ih][y8^5@-:SK#{1Ec{T">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="{9}v*Vz9Y6`gq5/kD$8K">
+              <field name="FIELDNAME">Rose</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="a2,I,P?:4NFKy*/Z2y{%">
+              <field name="FIELDNAME">Laptop_Hinge</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="eventHTMLElem" id="(x{S]/HR6O1x{SHj@0pV" x="290" y="310">
+      <field name="EVENT">click</field>
+      <field name="PARENT">FALSE</field>
+      <value name="ID">
+        <shadow type="text" id="9=VIIWs]Sxq?su*XtsQN">
+          <field name="TEXT">baseBlackBtn</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="/mBEGn3Dike!qJ@##@y_">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="MFu$-O=gW~.JEHH)U*rl">
+              <field name="FIELDNAME">Black</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="+%#gvbuAq]6%Pr-Ty%p^">
+              <field name="FIELDNAME">Laptop_Base</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="eventHTMLElem" id="w~x4c|LiKu|W}fJ(=q^x" x="890" y="310">
+      <field name="EVENT">click</field>
+      <field name="PARENT">FALSE</field>
+      <value name="ID">
+        <shadow type="text" id="{4TL[iSAfm|e[EmTm9@r">
+          <field name="TEXT">lidBlackBtn</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="%#sokc`4@J!@-@6e6NB8">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="_7})[%:xA78^([R*@M:K">
+              <field name="FIELDNAME">Black</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="td4~kc(agm$WFMg_%KD9">
+              <field name="FIELDNAME">Laptop_Lid</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="eventHTMLElem" id="$:PS_3q-h!}SDA)c$Zrz" x="1490" y="310">
+      <field name="EVENT">click</field>
+      <field name="PARENT">FALSE</field>
+      <value name="ID">
+        <shadow type="text" id="9ve8,_br2$Ioww:NTUy4">
+          <field name="TEXT">hingeBlackBtn</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="j@?Qx-uzcEom=R)jU.5e">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="Fco)PPA~h`!i*`Iyy0H`">
+              <field name="FIELDNAME">Black</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="ba#@MwD+tPv*._:maL=d">
+              <field name="FIELDNAME">Laptop_Hinge</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+  </tab>
+  <editorsettings viewport-x="1029" viewport-y="37" viewport-w="698" viewport-h="422" viewport-hidden="true" toolbox-library-mode="false" toolbox-minimized-mode="false"></editorsettings>
+</xml>
